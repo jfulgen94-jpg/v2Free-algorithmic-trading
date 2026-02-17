@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-surface font-sans text-white;
+    -webkit-app-region: no-drag;
+    user-select: none;
+    overflow: hidden;
+  }
+
+  /* Custom scrollbar — dark trading theme */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  /* Number tables — align decimals */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  /* Panel container */
+  .panel {
+    @apply rounded-lg border border-border bg-surface-100 overflow-hidden;
+  }
+  .panel-header {
+    @apply flex items-center justify-between px-4 py-2.5 border-b border-border text-sm font-medium text-gray-400;
+  }
+  .panel-body {
+    @apply p-0 overflow-auto;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply px-4 py-2 rounded-md bg-accent text-white font-medium text-sm
+           hover:bg-accent/90 transition-colors duration-150
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply px-3 py-1.5 rounded-md text-gray-400 text-sm
+           hover:bg-white/5 hover:text-white transition-colors duration-150;
+  }
+  .btn-success {
+    @apply px-4 py-2 rounded-md bg-bullish/20 text-bullish font-medium text-sm
+           hover:bg-bullish/30 transition-colors duration-150;
+  }
+  .btn-danger {
+    @apply px-4 py-2 rounded-md bg-bearish/20 text-bearish font-medium text-sm
+           hover:bg-bearish/30 transition-colors duration-150;
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-bullish {
+    @apply badge bg-bullish/15 text-bullish;
+  }
+  .badge-bearish {
+    @apply badge bg-bearish/15 text-bearish;
+  }
+  .badge-info {
+    @apply badge bg-info/15 text-info;
+  }
+  .badge-warning {
+    @apply badge bg-warning/15 text-warning;
+  }
+
+  /* Input */
+  .input {
+    @apply w-full px-3 py-2 rounded-md bg-surface-50 border border-border
+           text-white text-sm placeholder-gray-500
+           focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50
+           transition-colors duration-150;
+  }
+
+  /* Table */
+  .table-row {
+    @apply border-b border-border hover:bg-white/[0.03] transition-colors duration-100;
+  }
+  .table-cell {
+    @apply px-4 py-2.5 text-sm font-mono tabular-nums;
+  }
+  .table-header {
+    @apply px-4 py-2 text-xs font-medium text-gray-500 uppercase tracking-wider;
+  }
+}
+
+@layer utilities {
+  .text-bullish { color: #00ff41; }
+  .text-bearish { color: #ff3b30; }
+  .text-info { color: #1e90ff; }
+  .text-warning { color: #ffaa00; }
+
+  /* Pulse effects for real-time updates */
+  .pulse-up {
+    animation: pulse-green 1.5s ease-in-out;
+  }
+  .pulse-down {
+    animation: pulse-red 1.5s ease-in-out;
+  }
+
+  /* Drag region for title bar */
+  .drag-region {
+    -webkit-app-region: drag;
+  }
+  .no-drag {
+    -webkit-app-region: no-drag;
+  }
+}

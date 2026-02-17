@@ -1,0 +1,23 @@
+{
+  "telegram_enabled": false,
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "trading_config": {
+    "risk_per_trade": 0.02,
+    "stop_loss_pct": -0.10,
+    "take_profit_pct": 0.20,
+    "max_positions": 10,
+    "max_positions_per_sector": 3
+  },
+  "technical_patterns": {
+    "macd_threshold": 0.0,
+    "rsi_min": 30,
+    "rsi_max": 70,
+    "volatility_min": 0.02
+  },
+  "vix_patterns": {
+    "vix_panic_threshold": 40,
+    "stock_panic_threshold": -0.25,
+    "sector_volatility_threshold": 0.15
+  }
+}
