@@ -92,7 +92,7 @@ export class PythonBridge {
           ? join(pythonEnvDir, 'Lib', 'site-packages')
           : join(pythonEnvDir, 'Lib', 'site-packages')
 
-        this.process = spawn(pythonExe, ['-m', 'uvicorn', 'api:app', '--port', String(API_PORT), '--host', '127.0.0.1'], {
+        this.process = spawn(pythonExe, ['-m', 'uvicorn', 'api:app', '--port', String(API_PORT), '--host', '0.0.0.0'], {
           cwd: pythonDir,
           stdio: ['pipe', 'pipe', 'pipe'],
           env: {
@@ -243,6 +243,23 @@ export class PythonBridge {
     return this.apiCall('/api/scan-all', { timeoutMs: 600000 })
   }
 
+  async runAutoScan(sector?: string): Promise<Record<string, unknown>> {
+    const endpoint = sector
+      ? `/api/scan/auto?sector=${encodeURIComponent(sector)}`
+      : '/api/scan/auto'
+    return this.apiCall(endpoint, { timeoutMs: 600000 })
+  }
+
+  async getSectorEtfs(): Promise<Record<string, string>> {
+    return this.apiCall('/api/market/sector-etfs', { timeoutMs: 15000 })
+  }
+
+  async getSectorEtfStrength(period: string = '3mo', lookbackDays: number = 20): Promise<Record<string, unknown>> {
+    return this.apiCall(`/api/market/sector-etf-strength?period=${encodeURIComponent(period)}&lookback_days=${encodeURIComponent(String(lookbackDays))}`, {
+      timeoutMs: 600000,
+    })
+  }
+
   async getQuote(ticker: string): Promise<Record<string, unknown>> {
     return this.apiCall(`/api/market/quote/${ticker}`, { timeoutMs: 15000 })
   }
@@ -268,6 +285,53 @@ export class PythonBridge {
       method: 'DELETE',
       timeoutMs: 15000,
     })
+  }
+
+  async sellPosition(positionId: string, exitPrice: number): Promise<Record<string, unknown>> {
+    return this.apiCall(`/api/portfolio/${positionId}/sell`, {
+      method: 'POST',
+      body: JSON.stringify({ exitPrice }),
+      timeoutMs: 15000,
+    })
+  }
+
+  async getTradeHistory(): Promise<Record<string, unknown>> {
+    return this.apiCall('/api/trade-history', { timeoutMs: 30000 })
+  }
+
+  async calcKelly(payload: { account_balance: number; ticker?: string; atr_pct?: number; entry_price?: number }): Promise<Record<string, unknown>> {
+    return this.apiCall('/api/kelly', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+      timeoutMs: 10000,
+    })
+  }
+
+  async getPortfolioRisk(): Promise<Record<string, unknown>> {
+    return this.apiCall('/api/ml/portfolio-risk', { timeoutMs: 60000 })
+  }
+
+  async checkDrawdown(threshold?: number): Promise<Record<string, unknown>> {
+    const qs = threshold !== undefined ? `?threshold=${threshold}` : ''
+    return this.apiCall(`/api/portfolio/drawdown-check${qs}`, { timeoutMs: 10000 })
+  }
+
+  async getMarketRegime(): Promise<Record<string, unknown>> {
+    return this.apiCall('/api/ml/market-regime', { timeoutMs: 30000 })
+  }
+
+  async downloadTradeHistoryCsv(): Promise<string> {
+    const controller = new AbortController()
+    const timeout = setTimeout(() => controller.abort(), 30000)
+    try {
+      const res = await fetch(`${API_BASE}/api/trade-history/csv`, {
+        signal: controller.signal
+      })
+      if (!res.ok) throw new Error(`CSV download failed: ${res.status}`)
+      return res.text()
+    } finally {
+      clearTimeout(timeout)
+    }
   }
 
   // ─── Telegram ─────────────────────────────────────────────

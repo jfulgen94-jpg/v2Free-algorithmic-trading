@@ -6,7 +6,9 @@ const api = {
   // Scanner
   runScan: (strategy: string) => ipcRenderer.invoke('scanner:run', strategy),
   runAllScans: () => ipcRenderer.invoke('scanner:run-all'),
+  runAutoScan: (sector?: string) => ipcRenderer.invoke('scanner:run-auto', sector),
   getScannerStatus: () => ipcRenderer.invoke('scanner:status'),
+  getSectorEtfs: () => ipcRenderer.invoke('market:sector-etfs'),
 
   // Market data
   getQuote: (ticker: string) => ipcRenderer.invoke('market:quote', ticker),
@@ -17,6 +19,15 @@ const api = {
   getPortfolio: () => ipcRenderer.invoke('portfolio:get'),
   addPosition: (position: Record<string, unknown>) => ipcRenderer.invoke('portfolio:add', position),
   removePosition: (positionId: string) => ipcRenderer.invoke('portfolio:remove', positionId),
+  sellPosition: (positionId: string, exitPrice: number) =>
+    ipcRenderer.invoke('portfolio:sell', positionId, exitPrice),
+  getTradeHistory: () => ipcRenderer.invoke('trade-history:get'),
+  downloadTradeHistoryCsv: () => ipcRenderer.invoke('trade-history:csv'),
+  calcKelly: (payload: { account_balance: number; ticker?: string; atr_pct?: number; entry_price?: number }) =>
+    ipcRenderer.invoke('portfolio:kelly', payload),
+  getPortfolioRisk: () => ipcRenderer.invoke('portfolio:risk'),
+  checkDrawdown: (threshold?: number) => ipcRenderer.invoke('portfolio:drawdown-check', threshold),
+  getMarketRegime: () => ipcRenderer.invoke('ml:market-regime'),
 
   // H1: Settings persistence (local file)
   loadSettings: () => ipcRenderer.invoke('settings:load'),

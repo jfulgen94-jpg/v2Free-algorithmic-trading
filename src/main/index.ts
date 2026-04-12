@@ -77,14 +77,20 @@ function createWindow(): void {
 // ─── IPC Handlers ──────────────────────────────────────────
 // H3: All handlers registered once, cleaned up on window close
 // L11: Whitelist of valid strategy identifiers
-const VALID_STRATEGIES = new Set(['pbs', 'momentum', 'momentum_nasdaq', 'momentum_euro', 'volatility'])
+const VALID_STRATEGIES = new Set([
+  'pbs', 'momentum', 'momentum_nasdaq', 'momentum_euro', 'volatility', 'auto',
+  'pairs_sector',
+  'momentum_dax', 'momentum_ftse', 'momentum_ibex', 'momentum_cac',
+  'fr_pbs', 'fr_momentum', 'fr_asimetria',
+  'macro_pbs', 'macro_momentum', 'macro_asimetria',
+])
 
 function setupIPC(): void {
   // Python Bridge scan — L11: validate strategy before forwarding
   ipcMain.handle('scanner:run', async (_event, strategy: string) => {
     if (!pythonBridge) return { error: 'Python bridge not ready' }
     if (typeof strategy !== 'string' || !VALID_STRATEGIES.has(strategy)) {
-      return { error: `Invalid strategy: ${strategy}. Valid: ${[...VALID_STRATEGIES].join(', ')}` }
+      return { error: `Invalid strategy: ${strategy}. Valid: ${Array.from(VALID_STRATEGIES).join(', ')}` }
     }
     return pythonBridge.runScan(strategy)
   })
@@ -92,6 +98,16 @@ function setupIPC(): void {
   ipcMain.handle('scanner:run-all', async () => {
     if (!pythonBridge) return { error: 'Python bridge not ready' }
     return pythonBridge.runAllScans()
+  })
+
+  ipcMain.handle('scanner:run-auto', async (_event, sector?: string) => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.runAutoScan(sector)
+  })
+
+  ipcMain.handle('market:sector-etfs', async () => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.getSectorEtfs()
   })
 
   ipcMain.handle('scanner:status', async () => {
@@ -125,6 +141,41 @@ function setupIPC(): void {
     return pythonBridge.removePosition(positionId)
   })
 
+  ipcMain.handle('portfolio:sell', async (_event, positionId: string, exitPrice: number) => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.sellPosition(positionId, exitPrice)
+  })
+
+  ipcMain.handle('trade-history:get', async () => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.getTradeHistory()
+  })
+
+  ipcMain.handle('trade-history:csv', async () => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.downloadTradeHistoryCsv()
+  })
+
+  ipcMain.handle('portfolio:kelly', async (_event, payload: Record<string, unknown>) => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.calcKelly(payload as { account_balance: number; ticker?: string; atr_pct?: number; entry_price?: number })
+  })
+
+  ipcMain.handle('portfolio:risk', async () => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.getPortfolioRisk()
+  })
+
+  ipcMain.handle('portfolio:drawdown-check', async (_event, threshold?: number) => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.checkDrawdown(threshold)
+  })
+
+  ipcMain.handle('ml:market-regime', async () => {
+    if (!pythonBridge) return { error: 'Python bridge not ready' }
+    return pythonBridge.getMarketRegime()
+  })
+
   ipcMain.handle('app:version', () => {
     return app.getVersion()
   })
@@ -154,6 +205,20 @@ function setupIPC(): void {
     return pythonBridge.telegramLookupChatId()
   })
 
+  // Tunnel URL — for desktop UI to show connection info
+  ipcMain.handle('tunnel:status', async () => {
+    if (!pythonBridge) return { active: false, tunnel_url: null }
+    try {
+      const res = await fetch(`http://127.0.0.1:${API_PORT}/api/tunnel-url`, {
+        signal: AbortSignal.timeout(5000)
+      })
+      if (res.ok) return res.json()
+      return { active: false, tunnel_url: null }
+    } catch {
+      return { active: false, tunnel_url: null }
+    }
+  })
+
   // Window controls
   ipcMain.on('window:minimize', () => mainWindow?.minimize())
   ipcMain.on('window:maximize', () => {
@@ -171,9 +236,11 @@ function cleanupIPC(): void {
   const channels = [
     'scanner:run', 'scanner:run-all', 'scanner:status',
     'market:quote', 'market:history',
-    'portfolio:get', 'portfolio:add', 'portfolio:remove',
+    'portfolio:get', 'portfolio:add', 'portfolio:remove', 'portfolio:sell',
+    'trade-history:get', 'trade-history:csv',
     'app:version', 'settings:load', 'settings:save',
-    'telegram:status', 'telegram:save-config', 'telegram:test', 'telegram:lookup-chat-id'
+    'telegram:status', 'telegram:save-config', 'telegram:test', 'telegram:lookup-chat-id',
+    'tunnel:status'
   ]
   channels.forEach((ch) => ipcMain.removeHandler(ch))
   ipcMain.removeAllListeners('window:minimize')

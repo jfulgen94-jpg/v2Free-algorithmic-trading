@@ -25,9 +25,37 @@ export interface Signal {
   roc_252?: number
   roc_126?: number
   asimetria?: number
+  asymmetry?: number
+  up_freq?: number
   confianza?: string
   tipo?: string
   trailing_stop_pct?: number
+  ratio_rr?: string | number
+  // Fuerza Relativa
+  fr_strategy?: string
+  fr_indices?: string
+  // Macro
+  macro_sector?: string
+  macro_score?: number
+  // Pairs Trading
+  pair_ticker?: string
+  pair_leg2?: string
+  zscore?: number | null
+  spread?: number | null
+  hedge_ratio?: number | null
+  coint_pvalue?: number | null
+  adf_pvalue?: number | null
+  // YTD
+  ytd_pct?: number | null
+  // Fundamentales (Yahoo Finance)
+  tech_confidence?: number
+  fundamental_score?: number | null
+  revenue_growth?: number | null      // % p.ej. 22.5
+  earnings_growth?: number | null     // %
+  gross_margins?: number | null       // %
+  operating_margins?: number | null   // %
+  return_on_equity?: number | null    // %
+  forward_pe?: number | null
 }
 
 export interface PortfolioPosition {
@@ -47,14 +75,77 @@ export interface PortfolioPosition {
   entryDate: string
 }
 
+export interface ScanMeta {
+  universe_size?: number
+  filtered_count?: number
+  duration?: number
+  // Macro context
+  macro_signals?: Record<string, string>
+  top_sectors?: Array<{ sector: string; score: number; reasons: string[] }>
+  // FR context
+  fr_etf?: string
+  fr_sector?: string
+  // Pairs context
+  pairs_entry_z?: number
+  pairs_exit_z?: number
+  pairs_statsmodels_enabled?: boolean
+  pairs_sectors?: number
+  pairs_universe_tickers?: number
+  pairs_tested?: number
+  pairs_candidates?: number
+  pairs_selected?: number
+  pairs_best_pair?: string | null
+  pairs_best_zscore?: number | null
+  pairs_top_sectors?: Array<{ sector: string; count: number }>
+}
+
 export interface ScanResult {
   strategy: string
   signals: Signal[]
   timestamp: string
   duration: number
+  meta?: ScanMeta
 }
 
 export type PageId = 'scanner' | 'portfolio' | 'charts' | 'dashboard' | 'scheduler' | 'settings' | 'community' | 'formacion'
+
+// Trade history record (closed positions with P&L)
+export interface TradeRecord {
+  id: string
+  ticker: string
+  company: string
+  strategy: string
+  entryPrice: number
+  exitPrice: number
+  amount: number
+  shares: number
+  profit: number
+  profitPct: number
+  entryDate: string
+  exitDate: string
+  holdDays: number
+  result: 'WIN' | 'LOSS' | 'EVEN'
+}
+
+export interface TradeStats {
+  totalTrades: number
+  wins: number
+  losses: number
+  winRate: number
+  totalProfit: number
+  profitFactor: number
+  avgWin: number
+  avgLoss: number
+  avgHoldDays: number
+  bestTrade: number
+  worstTrade: number
+}
+
+export interface EquityCurvePoint {
+  date: string
+  equity: number
+  trade: string
+}
 
 // L4: Forum post types (persisted in store to survive navigation)
 export interface ForumReply {
@@ -118,6 +209,15 @@ interface AppState {
   setCommunityPosts: (posts: ForumPost[]) => void
   addCommunityPost: (post: ForumPost) => void
   updateCommunityPost: (post: ForumPost) => void
+
+  // Trade history (closed positions)
+  tradeHistory: TradeRecord[]
+  tradeStats: TradeStats | null
+  equityCurve: EquityCurvePoint[]
+  setTradeHistory: (trades: TradeRecord[]) => void
+  setTradeStats: (stats: TradeStats) => void
+  setEquityCurve: (curve: EquityCurvePoint[]) => void
+  addTradeRecord: (trade: TradeRecord) => void
 }
 
 export const useAppStore = create<AppState>((set) => ({
@@ -171,6 +271,16 @@ export const useAppStore = create<AppState>((set) => ({
     set((state) => ({
       communityPosts: state.communityPosts.map((p) => (p.id === post.id ? post : p)),
     })),
+
+  // Trade history
+  tradeHistory: [],
+  tradeStats: null,
+  equityCurve: [],
+  setTradeHistory: (tradeHistory) => set({ tradeHistory }),
+  setTradeStats: (tradeStats) => set({ tradeStats }),
+  setEquityCurve: (equityCurve) => set({ equityCurve }),
+  addTradeRecord: (trade) =>
+    set((state) => ({ tradeHistory: [trade, ...state.tradeHistory] })),
 }))
 
 // ─── L10: Memoized selectors ─────────────────────────────────
@@ -200,3 +310,10 @@ export const useAddPosition = () => useAppStore((s) => s.addPosition)
 export const useRemovePosition = () => useAppStore((s) => s.removePosition)
 export const useAddCommunityPost = () => useAppStore((s) => s.addCommunityPost)
 export const useUpdateCommunityPost = () => useAppStore((s) => s.updateCommunityPost)
+export const useTradeHistory = () => useAppStore((s) => s.tradeHistory)
+export const useTradeStats = () => useAppStore((s) => s.tradeStats)
+export const useEquityCurve = () => useAppStore((s) => s.equityCurve)
+export const useSetTradeHistory = () => useAppStore((s) => s.setTradeHistory)
+export const useSetTradeStats = () => useAppStore((s) => s.setTradeStats)
+export const useSetEquityCurve = () => useAppStore((s) => s.setEquityCurve)
+export const useAddTradeRecord = () => useAppStore((s) => s.addTradeRecord)
