@@ -1,7 +1,7 @@
 {
   "name": "v2free-electron",
-  "version": "2.0.0",
-  "description": "v2Free 2.0 — Professional Trading Signal Scanner",
+  "version": "2.1.0",
+  "description": "v2Free Desktop 2.1.0 — Professional Trading Signal Scanner",
   "main": "./out/main/index.js",
   "author": "v2Free Team",
   "license": "UNLICENSED",
@@ -12,15 +12,17 @@
     "preview": "electron-vite preview",
     "start": "electron-vite preview",
     "postinstall": "electron-builder install-app-deps",
-    "build:unpack": "npm run build && electron-builder --dir",
-    "build:win": "npm run build && electron-builder --win",
-    "build:mac": "npm run build && electron-builder --mac",
-    "build:linux": "npm run build && electron-builder --linux",
+    "clean:dist": "powershell -NoProfile -Command \"if (Test-Path dist) { Remove-Item dist -Recurse -Force }\"",
+    "build:unpack": "npm run clean:dist && npm run python:embed:sync && npm run build && electron-builder --dir",
+    "build:win": "npm run clean:dist && npm run python:embed:sync && npm run build && electron-builder --win",
+    "build:mac": "npm run clean:dist && npm run python:embed:sync && npm run build && electron-builder --mac",
+    "build:linux": "npm run clean:dist && npm run python:embed:sync && npm run build && electron-builder --linux",
     "lint": "eslint . --ext .ts,.tsx",
     "typecheck:node": "tsc --noEmit -p tsconfig.node.json",
     "typecheck:web": "tsc --noEmit -p tsconfig.web.json",
     "typecheck": "npm run typecheck:node && npm run typecheck:web",
     "python:install": ".venv\\Scripts\\pip install -r python\\requirements.txt",
+    "python:embed:sync": ".venv\\Scripts\\python.exe -m pip install --upgrade --retries 6 --timeout 120 --target .\\python-embed\\Lib\\site-packages -r .\\python\\requirements.txt",
     "python:dev": "cd python && ..\\.venv\\Scripts\\python -m uvicorn api:app --reload --port 8888"
   },
   "dependencies": {
@@ -59,7 +61,7 @@
   },
   "build": {
     "appId": "com.v2free.trading",
-    "productName": "v2Free 2.0",
+    "productName": "v2Free Desktop",
     "directories": {
       "buildResources": "resources"
     },
@@ -97,9 +99,16 @@
       "repo": "v2free-electron"
     },
     "win": {
+      "artifactName": "v2Free-Desktop-${version}-${arch}.${ext}",
       "target": [
         {
           "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
           "arch": [
             "x64"
           ]
@@ -122,15 +131,19 @@
       "icon": "resources/icon.png"
     },
     "nsis": {
-      "oneClick": true,
-      "allowToChangeInstallationDirectory": false,
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": false,
       "installerIcon": "resources/icon.ico",
       "uninstallerIcon": "resources/icon.ico",
       "installerHeaderIcon": "resources/icon.ico",
       "runAfterFinish": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "v2Free 2.0"
+      "shortcutName": "v2Free Desktop",
+      "uninstallDisplayName": "v2Free Desktop — Trading Signal Scanner",
+      "deleteAppDataOnUninstall": false,
+      "perMachine": false
     },
     "afterSign": null
   }
