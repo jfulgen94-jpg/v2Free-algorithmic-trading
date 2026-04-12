@@ -1,0 +1,41 @@
+source_ticker,company,sector,subsector,yfinance_ticker
+A2A.MI,A2A,Utilities,,A2A.MI
+AMP.MI,Amplifon,Health Care,,AMP.MI
+AZM.MI,Azimut,Financial Services,,AZM.MI
+BMED.MI,Banca Mediolanum,Financial Services,,BMED.MI
+BMPS.MI,Banca Monte dei Paschi di Siena,Banks,,BMPS.MI
+BAMI.MI,Banco BPM,Banks,,BAMI.MI
+BPSO.MI,Banca Popolare di Sondrio,Banks,,BPSO.MI
+BPE.MI,BPER Banca,Banks,,BPE.MI
+BC.MI,Brunello Cucinelli,Consumer Products and Services,,BC.MI
+BZU.MI,Buzzi,Construction and Materials,,BZU.MI
+CPR.MI,Campari,"Food, Beverage and Tobacco",,CPR.MI
+DIA.MI,Diasorin,Health Care,,DIA.MI
+ENEL.MI,Enel,Utilities,,ENEL.MI
+ENI.MI,Eni,Energy,,ENI.MI
+RACE.MI,Ferrari,Automobiles and Parts,,RACE.MI
+FBK.MI,FinecoBank,Banks,,FBK.MI
+G.MI,Generali,Insurance,,G.MI
+HER.MI,Hera,Utilities,,HER.MI
+IP.MI,Interpump Group,Industrial Goods and Services,,IP.MI
+ISP.MI,Intesa Sanpaolo,Banks,,ISP.MI
+INW.MI,INWIT,Telecommunications,,INW.MI
+IG.MI,Italgas,Utilities,,IG.MI
+IVG.MI,Iveco Group,Industrial Goods and Services,,IVG.MI
+LDO.MI,Leonardo,Industrial Goods and Services,,LDO.MI
+MB.MI,Mediobanca,Banks,,MB.MI
+MONC.MI,Moncler,Consumer Products and Services,,MONC.MI
+NEXI.MI,Nexi,Industrial Goods and Services,,NEXI.MI
+PIRC.MI,Pirelli,Automobiles and Parts,,PIRC.MI
+PST.MI,Poste italiane,Financial Services,,PST.MI
+PRY.MI,Prysmian,Industrial Goods and Services,,PRY.MI
+REC.MI,Recordati,Health Care,,REC.MI
+SPM.MI,Saipem,Energy,,SPM.MI
+SRG.MI,Snam,Energy,,SRG.MI
+STLAM.MI,Stellantis,Automobiles and Parts,,STLAM.MI
+STMMI.MI,STMicroelectronics,Technology,,STMMI.MI
+TIT.MI,Telecom Italia,Telecommunications,,TIT.MI
+TEN.MI,Tenaris,Energy,,TEN.MI
+TRN.MI,Terna,Utilities,,TRN.MI
+UCG.MI,UniCredit,Banks,,UCG.MI
+UNI.MI,Unipol,Insurance,,UNI.MI

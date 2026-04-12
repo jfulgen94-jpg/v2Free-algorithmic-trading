@@ -1,0 +1,101 @@
+source_ticker,company,sector,subsector,yfinance_ticker
+III,3i,Financial services,,III.L
+ADM,Admiral Group,Insurance,,ADM.L
+AAF,Airtel Africa,Telecommunications services,,AAF.L
+ALW,Alliance Witan,Investment Trusts,,ALW.L
+AAL,Anglo American plc,Mining,,AAL.L
+ANTO,Antofagasta plc,Mining,,ANTO.L
+ABF,Associated British Foods,Food & tobacco,,ABF.L
+AZN,AstraZeneca,Pharmaceuticals & biotechnology,,AZN.L
+AUTO,Autotrader Group,Media,,AUTO.L
+AV,Aviva,Life insurance,,AV.L
+BAB,Babcock International,Aerospace & defence,,BAB.L
+BA,BAE Systems,Aerospace & defence,,BA.L
+BARC,Barclays,Banks,,BARC.L
+BTRW,Barratt Redrow,Household goods & home construction,,BTRW.L
+BEZ,Beazley,Insurance,,BEZ.L
+BKG,Berkeley Group Holdings,Household goods & home construction,,BKG.L
+BP,BP,Oil & gas producers,,BP.L
+BATS,British American Tobacco,Tobacco,,BATS.L
+BLND,British Land,Real estate,,BLND.L
+BT.A,BT Group,Telecommunications services,,BT.A
+BNZL,Bunzl,Support services,,BNZL.L
+BRBY,Burberry Group,Personal goods,,BRBY.L
+CNA,Centrica,Multiline utilities,,CNA.L
+CCEP,Coca-Cola Europacific Partners,Beverages,,CCEP.L
+CCH,Coca-Cola HBC,Beverages,,CCH.L
+CPG,Compass Group,Support services,,CPG.L
+CTEC,Convatec,Health care equipment & supplies,,CTEC.L
+CRDA,Croda International,Chemicals,,CRDA.L
+DCC,DCC plc,Support services,,DCC.L
+DGE,Diageo,Beverages,,DGE.L
+DPLM,Diploma,Industrial Support services,,DPLM.L
+EDV,Endeavour Mining,Mining,,EDV.L
+ENT,Entain,Travel & leisure,,ENT.L
+EXPN,Experian,Support services,,EXPN.L
+FCIT,F & C Investment Trust,Collective investments,,FCIT.L
+FRES,Fresnillo plc,Mining,,FRES.L
+GAW,Games Workshop,Leisure Goods,,GAW.L
+GLEN,Glencore,Mining,,GLEN.L
+GSK,GSK plc,Pharmaceuticals & biotechnology,,GSK.L
+HLN,Haleon,Pharmaceuticals & biotechnology,,HLN.L
+HLMA,Halma plc,Electronic equipment & parts,,HLMA.L
+HSX,Hiscox,Non-life Insurance,,HSX.L
+HWDN,Howdens Joinery,Homebuilding & construction supplies,,HWDN.L
+HSBA,HSBC,Banks,,HSBA.L
+ICG,ICG,Financial services,,ICG.L
+IGG,IG Group,Financial services,,IGG.L
+IHG,IHG Hotels & Resorts,Travel & leisure,,IHG.L
+IMI,IMI,Industrial engineering,,IMI.L
+IMB,Imperial Brands,Tobacco,,IMB.L
+INF,Informa,Media,,INF.L
+IAG,International Airlines Group,Travel & leisure,,IAG.L
+ITRK,Intertek,Support services,,ITRK.L
+JD,JD Sports,General retailers,,JD.L
+BGEO,Lion Finance Group,Banking Services,,BGEO.L
+KGF,Kingfisher plc,Retailers,,KGF.L
+LAND,Land Securities,Real estate investment trusts,,LAND.L
+LGEN,Legal & General,Life insurance,,LGEN.L
+LLOY,Lloyds Banking Group,Banks,,LLOY.L
+LMP,LondonMetric Property,Real Estate Investment Trusts,,LMP.L
+LSEG,London Stock Exchange Group,Financial services,,LSEG.L
+MNG,M&G,Financial services,,MNG.L
+MKS,Marks & Spencer,Food & drug retailing,,MKS.L
+MRO,Melrose Industries,Aerospace & defence,,MRO.L
+MTLN,Metlen Energy & Metals,Multiline utilities,,MTLN.L
+MNDI,Mondi,Containers & packaging,,MNDI.L
+NG,National Grid plc,Multiline utilities,,NG.L
+NWG,NatWest Group,Banks,,NWG.L
+NXT,Next plc,General retailers,,NXT.L
+PSON,Pearson plc,Media,,PSON.L
+PSH,Pershing Square Holdings,Financial services,,PSH.L
+PSN,Persimmon,Household goods & home construction,,PSN.L
+PCT,Polar Capital Technology Trust,Investment trusts,,PCT.L
+PRU,Prudential plc,Life insurance,,PRU.L
+RKT,Reckitt,Household goods & home construction,,RKT.L
+REL,RELX,Media,,REL.L
+RTO,Rentokil Initial,Support services,,RTO.L
+RMV,Rightmove,Media,,RMV.L
+RIO,Rio Tinto,Mining,,RIO.L
+RR,Rolls-Royce Holdings,Aerospace & defence,,RR.L
+SGE,Sage Group,Software & computer services,,SGE.L
+SBRY,Sainsbury's,Food & drug retailing,,SBRY.L
+SDR,Schroders,Financial services,,SDR.L
+SMT,Scottish Mortgage Investment Trust,Collective investments,,SMT.L
+SGRO,Segro,Real estate investment trusts,,SGRO.L
+SVT,Severn Trent,Multiline utilities,,SVT.L
+SHEL,Shell plc,Oil & gas producers,,SHEL.L
+SMIN,Smiths Group,General industrials,,SMIN.L
+SN,Smith & Nephew,Health care equipment & supplies,,SN.L
+SPX,Spirax Group,Industrial engineering,,SPX.L
+SSE,SSE plc,Electrical utilities & independent power producers,,SSE.L
+STAN,Standard Chartered,Banks,,STAN.L
+SDLF,Standard Life,Life insurance,,SDLF.L
+STJ,St. James's Place,Financial services,,STJ.L
+TSCO,Tesco,Food & drug retailing,,TSCO.L
+BBOX,Tritax Big Box REIT,Real Estate Investment Trusts,,BBOX.L
+ULVR,Unilever,Personal goods,,ULVR.L
+UU,United Utilities,Multiline utilities,,UU.L
+VOD,Vodafone Group,Mobile telecommunications,,VOD.L
+WEIR,Weir Group,Industrial goods and services,,WEIR.L
+WTB,Whitbread,Retail hospitality,,WTB.L

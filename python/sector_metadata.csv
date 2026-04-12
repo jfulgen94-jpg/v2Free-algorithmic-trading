@@ -1,0 +1,655 @@
+Ticker,Company,Sector,Subsector,Theme,Size,Region,MarketCapBucket,Exchange,SectorETF,Source
+MMM,3M,Industrials,Industrial Conglomerates,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+AOS,A. O. Smith,Industrials,Building Products,Industrials,MidCap,Global,MidCap,NYSE/NASDAQ,XLI,SP500
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+ABBV,AbbVie,Health Care,Biotechnology,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+ACN,Accenture,Information Technology,IT Consulting & Other Services,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+ADBE,Adobe Inc.,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,Energy,MidCap,Global,MidCap,NYSE/NASDAQ,XLE,SP500
+AFL,Aflac,Financials,Life & Health Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+A,Agilent Technologies,Health Care,Life Sciences Tools & Services,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+APD,Air Products,Materials,Industrial Gases,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,Real Estate,MidCap,USA,MidCap,NYSE/NASDAQ,XLRE,SP500
+ALGN,Align Technology,Health Care,Health Care Supplies,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+ALLE,Allegion,Industrials,Building Products,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+LNT,Alliant Energy,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+ALL,Allstate,Financials,Property & Casualty Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+MO,Altria,Consumer Staples,Tobacco,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+AMZN,Amazon,Consumer Discretionary,Broadline Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+AEE,Ameren,Utilities,Multi-Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+AEP,American Electric Power,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+AXP,American Express,Financials,Consumer Finance,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+AIG,American International Group,Financials,Multi-line Insurance,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+AMT,American Tower,Real Estate,Telecom Tower REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+AWK,American Water Works,Utilities,Water Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+AME,Ametek,Industrials,Electrical Components & Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+AMGN,Amgen,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+APH,Amphenol,Information Technology,Electronic Components,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+ADI,Analog Devices,Information Technology,Semiconductors,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+AON,Aon plc,Financials,Insurance Brokers,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+ANET,Arista Networks,Information Technology,Communications Equipment,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+AIZ,Assurant,Financials,Multi-line Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+T,AT&T,Communication Services,Integrated Telecommunication Services,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+ATO,Atmos Energy,Utilities,Gas Utilities,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+ADSK,Autodesk,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+AZO,AutoZone,Consumer Discretionary,Automotive Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+AVB,AvalonBay Communities,Real Estate,Multi-Family Residential REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+AXON,Axon Enterprise,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+BAC,Bank of America,Financials,Diversified Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+BAX,Baxter International,Health Care,Health Care Equipment,Healthcare,MidCap,Global,MidCap,NYSE/NASDAQ,XLV,SP500
+BDX,Becton Dickinson,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+BRK.B,Berkshire Hathaway,Financials,Multi-Sector Holdings,Financials,,Global,,NYSE/NASDAQ,XLF,SP500
+BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,Healthcare,MidCap,Global,MidCap,NYSE/NASDAQ,XLV,SP500
+BIIB,Biogen,Health Care,Biotechnology,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+BLK,BlackRock,Financials,Asset Management & Custody Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+XYZ,"Block, Inc.",Financials,Transaction & Payment Processing Services,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+BK,BNY Mellon,Financials,Asset Management & Custody Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+BA,Boeing,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+BSX,Boston Scientific,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+AVGO,Broadcom,Information Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+BRO,Brown & Brown,Financials,Insurance Brokers,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+BF.B,Brown–Forman,Consumer Staples,Distillers & Vintners,Consumer,,Global,,NYSE/NASDAQ,XLP,SP500
+BLDR,Builders FirstSource,Industrials,Building Products,Industrials,MidCap,USA,MidCap,NYSE/NASDAQ,XLI,SP500
+BG,Bunge Global,Consumer Staples,Agricultural Products & Services,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+BXP,"BXP, Inc.",Real Estate,Office REITs,Real Estate,MidCap,Global,MidCap,NYSE/NASDAQ,XLRE,SP500
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+CDNS,Cadence Design Systems,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+CZR,Caesars Entertainment,Consumer Discretionary,Casinos & Gaming,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+CPB,Campbell's Company (The),Consumer Staples,Packaged Foods & Meats,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+COF,Capital One,Financials,Consumer Finance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+CAH,Cardinal Health,Health Care,Health Care Distributors,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+KMX,CarMax,Consumer Discretionary,Automotive Retail,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+CCL,Carnival,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+CARR,Carrier Global,Industrials,Building Products,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+CBRE,CBRE Group,Real Estate,Real Estate Services,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+CDW,CDW Corporation,Information Technology,Technology Distributors,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+COR,Cencora,Health Care,Health Care Distributors,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+CNC,Centene Corporation,Health Care,Managed Health Care,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,Healthcare,MidCap,Global,MidCap,NYSE/NASDAQ,XLV,SP500
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+CHTR,Charter Communications,Communication Services,Cable & Satellite,Communication,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLC,SP500
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+CB,Chubb Limited,Financials,Property & Casualty Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+CHD,Church & Dwight,Consumer Staples,Household Products,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+CI,Cigna,Health Care,Health Care Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+CTAS,Cintas,Industrials,Diversified Support Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+CSCO,Cisco,Information Technology,Communications Equipment,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+C,Citigroup,Financials,Diversified Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+CFG,Citizens Financial Group,Financials,Regional Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+CLX,Clorox,Consumer Staples,Household Products,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+CME,CME Group,Financials,Financial Exchanges & Data,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+CMS,CMS Energy,Utilities,Multi-Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+CTSH,Cognizant,Information Technology,IT Consulting & Other Services,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+COIN,Coinbase,Financials,Financial Exchanges & Data,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+CL,Colgate-Palmolive,Consumer Staples,Household Products,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+CMCSA,Comcast,Communication Services,Cable & Satellite,Communication,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLC,SP500
+CAG,Conagra Brands,Consumer Staples,Packaged Foods & Meats,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+ED,Consolidated Edison,Utilities,Multi-Utilities,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+CEG,Constellation Energy,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+COO,Cooper Companies (The),Health Care,Health Care Supplies,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+CPRT,Copart,Industrials,Diversified Support Services,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+GLW,Corning Inc.,Information Technology,Electronic Components,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+CPAY,Corpay,Financials,Transaction & Payment Processing Services,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+CTVA,Corteva,Materials,Fertilizers & Agricultural Chemicals,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+CSGP,CoStar Group,Real Estate,Real Estate Services,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+CTRA,Coterra,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+CRWD,CrowdStrike,Information Technology,Systems Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+CCI,Crown Castle,Real Estate,Telecom Tower REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+CSX,CSX Corporation,Industrials,Rail Transportation,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+CVS,CVS Health,Health Care,Health Care Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+DDOG,Datadog,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+DVA,DaVita,Health Care,Health Care Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+DAY,Dayforce,Industrials,Human Resource & Employment Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+DECK,Deckers Brands,Consumer Discretionary,Footwear,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+DAL,Delta Air Lines,Industrials,Passenger Airlines,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+DXCM,Dexcom,Health Care,Health Care Equipment,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+DLR,Digital Realty,Real Estate,Data Center REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+D,Dominion Energy,Utilities,Multi-Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+DPZ,Domino's,Consumer Discretionary,Restaurants,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+DOW,Dow Inc.,Materials,Commodity Chemicals,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+DHI,D. R. Horton,Consumer Discretionary,Homebuilding,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+DTE,DTE Energy,Utilities,Multi-Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+DUK,Duke Energy,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+DD,DuPont,Materials,Specialty Chemicals,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+EMN,Eastman Chemical Company,Materials,Specialty Chemicals,Industrials,MidCap,Global,MidCap,NYSE/NASDAQ,XLI,SP500
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+ECL,Ecolab,Materials,Specialty Chemicals,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+EIX,Edison International,Utilities,Electric Utilities,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+EA,Electronic Arts,Communication Services,Interactive Home Entertainment,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+ELV,Elevance Health,Health Care,Managed Health Care,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+ENPH,Enphase Energy,Information Technology,Semiconductor Materials & Equipment,Technology,MidCap,USA,MidCap,NYSE/NASDAQ,XLK,SP500
+ETR,Entergy,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+EPAM,EPAM Systems,Information Technology,IT Consulting & Other Services,Technology,MidCap,Global,MidCap,NYSE/NASDAQ,XLK,SP500
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+EFX,Equifax,Industrials,Research & Consulting Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+EQIX,Equinix,Real Estate,Data Center REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+EQR,Equity Residential,Real Estate,Multi-Family Residential REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+ERIE,Erie Indemnity,Financials,Insurance Brokers,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+EG,Everest Group,Financials,Reinsurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+EVRG,Evergy,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+ES,Eversource Energy,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+EXC,Exelon,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+EXR,Extra Space Storage,Real Estate,Self-Storage REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+FFIV,"F5, Inc.",Information Technology,Communications Equipment,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+FDS,FactSet,Financials,Financial Exchanges & Data,Financials,MidCap,Global,MidCap,NYSE/NASDAQ,XLF,SP500
+FICO,Fair Isaac,Information Technology,Application Software,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+FAST,Fastenal,Industrials,Trading Companies & Distributors,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,Real Estate,MidCap,Global,MidCap,NYSE/NASDAQ,XLRE,SP500
+FDX,FedEx,Industrials,Air Freight & Logistics,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+FITB,Fifth Third Bancorp,Financials,Regional Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+FSLR,First Solar,Information Technology,Semiconductors,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+FE,FirstEnergy,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+FI,Fiserv,Financials,Transaction & Payment Processing Services,Financials,,Global,,NYSE/NASDAQ,XLF,SP500
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+FTNT,Fortinet,Information Technology,Systems Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+FOX,Fox Corporation (Class B),Communication Services,Broadcasting,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+BEN,Franklin Resources,Financials,Asset Management & Custody Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+FCX,Freeport-McMoRan,Materials,Copper,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+GRMN,Garmin,Consumer Discretionary,Consumer Electronics,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+IT,Gartner,Information Technology,IT Consulting & Other Services,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+GE,GE Aerospace,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+GEHC,GE HealthCare,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+GEN,Gen Digital,Information Technology,Systems Software,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+GNRC,Generac,Industrials,Electrical Components & Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+GD,General Dynamics,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+GIS,General Mills,Consumer Staples,Packaged Foods & Meats,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+GILD,Gilead Sciences,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+GPN,Global Payments,Financials,Transaction & Payment Processing Services,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+GL,Globe Life,Financials,Life & Health Insurance,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+HIG,Hartford (The),Financials,Property & Casualty Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+HAS,Hasbro,Consumer Discretionary,Leisure Products,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+HCA,HCA Healthcare,Health Care,Health Care Facilities,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+DOC,Healthpeak Properties,Real Estate,Health Care REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+HSIC,Henry Schein,Health Care,Health Care Distributors,Healthcare,MidCap,USA,MidCap,NYSE/NASDAQ,XLV,SP500
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+HOLX,Hologic,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+HON,Honeywell,Industrials,Industrial Conglomerates,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+HUM,Humana,Health Care,Managed Health Care,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+HBAN,Huntington Bancshares,Financials,Regional Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+IBM,IBM,Information Technology,IT Consulting & Other Services,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+INCY,Incyte,Health Care,Biotechnology,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+PODD,Insulet Corporation,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+INTC,Intel,Information Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+IPG,Interpublic Group of Companies (The),Communication Services,Advertising,Communication,,USA,,NYSE/NASDAQ,XLC,SP500
+INTU,Intuit,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+IVZ,Invesco,Financials,Asset Management & Custody Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+IQV,IQVIA,Health Care,Life Sciences Tools & Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+IRM,Iron Mountain,Real Estate,Other Specialized REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+J,Jacobs Solutions,Industrials,Construction & Engineering,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+JCI,Johnson Controls,Industrials,Building Products,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+JPM,JPMorgan Chase,Financials,Diversified Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+K,Kellanova,Consumer Staples,Packaged Foods & Meats,Consumer,,Global,,NYSE/NASDAQ,XLP,SP500
+KVUE,Kenvue,Consumer Staples,Personal Care Products,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+KEY,KeyCorp,Financials,Regional Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+KMB,Kimberly-Clark,Consumer Staples,Household Products,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+KIM,Kimco Realty,Real Estate,Retail REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+KKR,KKR & Co.,Financials,Asset Management & Custody Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+KR,Kroger,Consumer Staples,Food Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+LHX,L3Harris,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+LH,Labcorp,Health Care,Health Care Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+LW,Lamb Weston,Consumer Staples,Packaged Foods & Meats,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+LDOS,Leidos,Industrials,Diversified Support Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+LEN,Lennar,Consumer Discretionary,Homebuilding,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+LII,Lennox International,Industrials,Building Products,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+LLY,Lilly (Eli),Health Care,Pharmaceuticals,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+LIN,Linde plc,Materials,Industrial Gases,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+LKQ,LKQ Corporation,Consumer Discretionary,Distributors,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+L,Loews Corporation,Financials,Multi-line Insurance,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+LYB,LyondellBasell,Materials,Specialty Chemicals,Industrials,LargeCap,Europe,LargeCap,NYSE/NASDAQ,XLI,SP500
+MTB,M&T Bank,Financials,Regional Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+MKTX,MarketAxess,Financials,Financial Exchanges & Data,Financials,MidCap,USA,MidCap,NYSE/NASDAQ,XLF,SP500
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+MMC,Marsh McLennan,Financials,Insurance Brokers,Financials,,USA,,NYSE/NASDAQ,XLF,SP500
+MLM,Martin Marietta Materials,Materials,Construction Materials,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+MAS,Masco,Industrials,Building Products,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+MA,Mastercard,Financials,Transaction & Payment Processing Services,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+MTCH,Match Group,Communication Services,Interactive Media & Services,Communication,MidCap,USA,MidCap,NYSE/NASDAQ,XLC,SP500
+MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+MCD,McDonald's,Consumer Discretionary,Restaurants,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+MCK,McKesson Corporation,Health Care,Health Care Distributors,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+MDT,Medtronic,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+MRK,Merck & Co.,Health Care,Pharmaceuticals,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+META,Meta Platforms,Communication Services,Interactive Media & Services,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+MET,MetLife,Financials,Life & Health Insurance,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+MCHP,Microchip Technology,Information Technology,Semiconductors,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+MU,Micron Technology,Information Technology,Semiconductors,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+MSFT,Microsoft,Information Technology,Systems Software,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+MRNA,Moderna,Health Care,Biotechnology,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+MHK,Mohawk Industries,Consumer Discretionary,Home Furnishings,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+MOH,Molina Healthcare,Health Care,Managed Health Care,Healthcare,MidCap,USA,MidCap,NYSE/NASDAQ,XLV,SP500
+TAP,Molson Coors Beverage Company,Consumer Staples,Brewers,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,Industrials,MidCap,Global,MidCap,NYSE/NASDAQ,XLI,SP500
+MSI,Motorola Solutions,Information Technology,Communications Equipment,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+MSCI,MSCI Inc.,Financials,Financial Exchanges & Data,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+NFLX,Netflix,Communication Services,Movies & Entertainment,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+NEM,Newmont,Materials,Gold,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+NWSA,News Corp (Class A),Communication Services,Publishing,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+NWS,News Corp (Class B),Communication Services,Publishing,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+NEE,NextEra Energy,Utilities,Multi-Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+NI,NiSource,Utilities,Multi-Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+NSC,Norfolk Southern,Industrials,Rail Transportation,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Real Estate,MidCap,Global,MidCap,NYSE/NASDAQ,XLRE,SP500
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+NUE,Nucor,Materials,Steel,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+NVDA,Nvidia,Information Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+NXPI,NXP Semiconductors,Information Technology,Semiconductors,Technology,LargeCap,Europe,LargeCap,NYSE/NASDAQ,XLK,SP500
+ORLY,O’Reilly Automotive,Consumer Discretionary,Automotive Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+ODFL,Old Dominion,Industrials,Cargo Ground Transportation,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+OMC,Omnicom Group,Communication Services,Advertising,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+ON,ON Semiconductor,Information Technology,Semiconductors,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+ORCL,Oracle Corporation,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+PLTR,Palantir Technologies,Information Technology,Application Software,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+PANW,Palo Alto Networks,Information Technology,Systems Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+PSKY,Paramount Skydance Corporation,Communication Services,Movies & Entertainment,Communication,MidCap,USA,MidCap,NYSE/NASDAQ,XLC,SP500
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+PAYX,Paychex,Industrials,Human Resource & Employment Services,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+PAYC,Paycom,Industrials,Human Resource & Employment Services,Industrials,MidCap,Global,MidCap,NYSE/NASDAQ,XLI,SP500
+PYPL,PayPal,Financials,Transaction & Payment Processing Services,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+PFE,Pfizer,Health Care,Pharmaceuticals,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+PCG,PG&E Corporation,Utilities,Multi-Utilities,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+PM,Philip Morris International,Consumer Staples,Tobacco,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+PNC,PNC Financial Services,Financials,Diversified Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+POOL,Pool Corporation,Consumer Discretionary,Distributors,Consumer,MidCap,Global,MidCap,NYSE/NASDAQ,XLP,SP500
+PPG,PPG Industries,Materials,Specialty Chemicals,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+PPL,PPL Corporation,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+PFG,Principal Financial Group,Financials,Life & Health Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+PG,Procter & Gamble,Consumer Staples,Personal Care Products,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+PLD,Prologis,Real Estate,Industrial REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+PRU,Prudential Financial,Financials,Life & Health Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+PTC,PTC Inc.,Information Technology,Application Software,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+PSA,Public Storage,Real Estate,Self-Storage REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+PWR,Quanta Services,Industrials,Construction & Engineering,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+QCOM,Qualcomm,Information Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+DGX,Quest Diagnostics,Health Care,Health Care Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+RTX,RTX Corporation,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+O,Realty Income,Real Estate,Retail REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+REG,Regency Centers,Real Estate,Retail REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+RF,Regions Financial Corporation,Financials,Regional Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+RSG,Republic Services,Industrials,Environmental & Facilities Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+RMD,ResMed,Health Care,Health Care Equipment,Healthcare,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLV,SP500
+RVTY,Revvity,Health Care,Health Care Equipment,Healthcare,MidCap,Global,MidCap,NYSE/NASDAQ,XLV,SP500
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+SPGI,S&P Global,Financials,Financial Exchanges & Data,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+CRM,Salesforce,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+SBAC,SBA Communications,Real Estate,Telecom Tower REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+SRE,Sempra,Utilities,Multi-Utilities,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+NOW,ServiceNow,Information Technology,Systems Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+SPG,Simon Property Group,Real Estate,Retail REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+SWKS,Skyworks Solutions,Information Technology,Semiconductors,Technology,MidCap,USA,MidCap,NYSE/NASDAQ,XLK,SP500
+SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+SOLV,Solventum,Health Care,Health Care Technology,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+SO,Southern Company,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+LUV,Southwest Airlines,Industrials,Passenger Airlines,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+SBUX,Starbucks,Consumer Discretionary,Restaurants,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+STT,State Street Corporation,Financials,Asset Management & Custody Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+STLD,Steel Dynamics,Materials,Steel,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+STE,Steris,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+SYK,Stryker Corporation,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+SYF,Synchrony Financial,Financials,Consumer Finance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+SNPS,Synopsys,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+SYY,Sysco,Consumer Staples,Food Distributors,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,Communication,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLC,SP500
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+TXN,Texas Instruments,Information Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+TXT,Textron,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+TTD,Trade Desk (The),Communication Services,Advertising,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+TT,Trane Technologies,Industrials,Building Products,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+TDG,TransDigm Group,Industrials,Aerospace & Defense,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+TRV,Travelers Companies (The),Financials,Property & Casualty Insurance,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+TRMB,Trimble Inc.,Information Technology,Electronic Equipment & Instruments,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+TFC,Truist Financial,Financials,Diversified Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+TYL,Tyler Technologies,Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+USB,U.S. Bancorp,Financials,Diversified Banks,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+UBER,Uber,Industrials,Passenger Ground Transportation,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,Real Estate,,Global,,NYSE/NASDAQ,XLRE,SP500
+ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+UNP,Union Pacific Corporation,Industrials,Rail Transportation,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+URI,United Rentals,Industrials,Trading Companies & Distributors,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+UNH,UnitedHealth Group,Health Care,Managed Health Care,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+UHS,Universal Health Services,Health Care,Health Care Facilities,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+VTR,Ventas,Real Estate,Health Care REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+VLTO,Veralto,Industrials,Environmental & Facilities Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+VRSN,Verisign,Information Technology,Internet Services & Infrastructure,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+VZ,Verizon,Communication Services,Integrated Telecommunication Services,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+VTRS,Viatris,Health Care,Pharmaceuticals,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,Real Estate,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLRE,SP500
+V,Visa Inc.,Financials,Transaction & Payment Processing Services,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+VST,Vistra Corp.,Utilities,Electric Utilities,Energy,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLE,SP500
+VMC,Vulcan Materials Company,Materials,Construction Materials,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLI,SP500
+WBA,Walgreens Boots Alliance,Consumer Staples,Drug Retail,Consumer,,Global,,NYSE/NASDAQ,XLP,SP500
+WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+WBD,Warner Bros. Discovery,Communication Services,Broadcasting,Communication,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLC,SP500
+WM,Waste Management,Industrials,Environmental & Facilities Services,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+WEC,WEC Energy Group,Utilities,Electric Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+WFC,Wells Fargo,Financials,Diversified Banks,Financials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLF,SP500
+WELL,Welltower,Real Estate,Health Care REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+WST,West Pharmaceutical Services,Health Care,Health Care Supplies,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+WY,Weyerhaeuser,Real Estate,Timber REITs,Real Estate,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLRE,SP500
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,Consumer,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLP,SP500
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+WTW,Willis Towers Watson,Financials,Insurance Brokers,Financials,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLF,SP500
+WDAY,"Workday, Inc.",Information Technology,Application Software,Technology,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLK,SP500
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+XEL,Xcel Energy,Utilities,Multi-Utilities,Energy,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLE,SP500
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,Industrials,LargeCap,USA,LargeCap,NYSE/NASDAQ,XLI,SP500
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,Consumer,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLP,SP500
+ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,Technology,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLK,SP500
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+ZTS,Zoetis,Health Care,Pharmaceuticals,Healthcare,LargeCap,Global,LargeCap,NYSE/NASDAQ,XLV,SP500
+ADBE,Adobe Inc.,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+AMD,Advanced Micro Devices,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ABNB,Airbnb,Consumer Discretionary,Diversified Commercial Services,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+ALNY,Alnylam Pharmaceuticals,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+GOOGL,Alphabet Inc. (Class A),Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+GOOG,Alphabet Inc. (Class C),Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+AMZN,Amazon,Consumer Discretionary,Catalog/Specialty Distribution,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+AEP,American Electric Power,Utilities,Electric Utilities,Energy,LargeCap,USA,LargeCap,NASDAQ,XLE,NASDAQ100
+AMGN,Amgen,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+ADI,Analog Devices,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+AAPL,Apple Inc.,Technology,Computer Manufacturing,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+AMAT,Applied Materials,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+APP,AppLovin,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ARM,Arm Holdings,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ASML,ASML Holding,Technology,Industrial Machinery,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+TEAM,Atlassian,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ADSK,Autodesk,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ADP,Automatic Data Processing,Industrials,Diversified Commercial Services,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+AXON,Axon Enterprise,Industrials,Ordnance & Accessories,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+BKR,Baker Hughes,Energy,Oil Equipment & Services,Energy,LargeCap,USA,LargeCap,NASDAQ,XLE,NASDAQ100
+BKNG,Booking Holdings,Consumer Discretionary,Transportation Services,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+AVGO,Broadcom,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+CDNS,Cadence Design Systems,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+CHTR,Charter Communications,Telecommunications,Cable & Other Pay Television Services,Communication,LargeCap,USA,LargeCap,NASDAQ,XLC,NASDAQ100
+CTAS,Cintas,Industrials,Garments & Clothing,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+CSCO,Cisco,Telecommunications,Computer Communications Equipment,Communication,LargeCap,USA,LargeCap,NASDAQ,XLC,NASDAQ100
+CCEP,Coca-Cola Europacific Partners,Consumer Staples,Soft Drinks,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+CTSH,Cognizant,Technology,EDP Services,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+CMCSA,Comcast,Telecommunications,Cable & Other Pay Television Services,Communication,LargeCap,USA,LargeCap,NASDAQ,XLC,NASDAQ100
+CEG,Constellation Energy,Utilities,Electric Utilities,Energy,LargeCap,USA,LargeCap,NASDAQ,XLE,NASDAQ100
+CPRT,Copart,Consumer Discretionary,Retail,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+CSGP,CoStar Group,Real Estate,Real Estate,Real Estate,LargeCap,USA,LargeCap,NASDAQ,XLRE,NASDAQ100
+COST,Costco,Consumer Discretionary,Department/Specialty Retail Stores,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+CRWD,CrowdStrike,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+CSX,CSX Corporation,Industrials,Railroads,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+DDOG,Datadog,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+DXCM,DexCom,Health Care,Medical/Dental Instruments,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+FANG,Diamondback Energy,Energy,Oil & Gas Production,Energy,LargeCap,USA,LargeCap,NASDAQ,XLE,NASDAQ100
+DASH,DoorDash,Technology,EDP Services,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+EA,Electronic Arts,Consumer Discretionary,Miscellaneous Amusement & Recreation Services,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+EXC,Exelon,Utilities,Power Generation,Energy,LargeCap,USA,LargeCap,NASDAQ,XLE,NASDAQ100
+FAST,Fastenal,Industrials,Construction & Materials,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+FER,Ferrovial,Industrials,Military Government Technical,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+FTNT,Fortinet,Technology,Computer Peripheral Equipment,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+GEHC,GE HealthCare,Health Care,Medical Electronics,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+GILD,Gilead Sciences,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+HON,Honeywell,Industrials,Aerospace,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+IDXX,Idexx Laboratories,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+INSM,Insmed Incorporated,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+INTC,Intel,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+INTU,Intuit,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ISRG,Intuitive Surgical,Health Care,Industrial Specialties,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+KLAC,KLA Corporation,Technology,Electronic Components,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+LRCX,Lam Research,Technology,Industrial Machinery,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+LIN,Linde plc,Basic Materials,Major Chemicals,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+MAR,Marriott International,Consumer Discretionary,Hotels/Resorts,Real Estate,LargeCap,USA,LargeCap,NASDAQ,XLRE,NASDAQ100
+MRVL,Marvell Technology,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+MELI,Mercado Libre,Consumer Discretionary,Catalog/Specialty Distribution,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+META,Meta Platforms,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+MCHP,Microchip Technology,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+MU,Micron Technology,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+MSFT,Microsoft,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+MSTR,MicroStrategy,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+MPWR,Monolithic Power Systems,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+MNST,Monster Beverage,Consumer Staples,Soft Drinks,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+NFLX,Netflix Inc.,Consumer Discretionary,Consumer Electronics,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+NVDA,Nvidia,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+NXPI,NXP Semiconductors,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ORLY,O'Reilly Automotive,Consumer Discretionary,Auto & Home Supply Stores,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+ODFL,Old Dominion Freight Line,Industrials,Trucking Freight/Courier Services,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+PCAR,Paccar,Consumer Discretionary,Motor Vehicles,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+PLTR,Palantir Technologies,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+PANW,Palo Alto Networks,Technology,Computer Peripheral Equipment,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+PAYX,Paychex,Industrials,Diversified Commercial Services,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+PYPL,PayPal,Industrials,Diversified Commercial Services,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+PDD,PDD Holdings,Technology,EDP Services,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+PEP,PepsiCo,Consumer Staples,Soft Drinks,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+QCOM,Qualcomm,Technology,Broadcasting & Communications Equipment,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+ROP,Roper Technologies,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ROST,Ross Stores,Consumer Discretionary,Clothing/Shoe/Accessory Stores,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+STX,Seagate Technology,Technology,Electronic Components,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+SHOP,Shopify,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+SBUX,Starbucks,Consumer Discretionary,Restaurants,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+SNPS,Synopsys,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+TMUS,T-Mobile US,Telecommunications,Telecommunications Service Providers,Communication,LargeCap,USA,LargeCap,NASDAQ,XLC,NASDAQ100
+TTWO,Take-Two Interactive,Consumer Discretionary,Miscellaneous Amusement & Recreation Services,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+TSLA,Tesla Inc.,Consumer Discretionary,Automobiles & Parts,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+TXN,Texas Instruments,Technology,Semiconductors,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+TRI,Thomson Reuters,Technology,Computer Software,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+VRSK,Verisk Analytics,Industrials,Diversified Commercial Services,Industrials,LargeCap,USA,LargeCap,NASDAQ,XLI,NASDAQ100
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,Healthcare,LargeCap,USA,LargeCap,NASDAQ,XLV,NASDAQ100
+WMT,Walmart,Consumer Discretionary,Department/Specialty Retail Stores,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+WBD,Warner Bros. Discovery,Consumer Discretionary,Miscellaneous Amusement & Recreation Services,Consumer,LargeCap,USA,LargeCap,NASDAQ,XLP,NASDAQ100
+WDC,Western Digital,Technology,Electronic Components,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+WDAY,Workday Inc.,Technology,EDP Services,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+XEL,Xcel Energy,Utilities,Power Generation,Energy,LargeCap,USA,LargeCap,NASDAQ,XLE,NASDAQ100
+ZS,Zscaler,Technology,EDP Services,Technology,LargeCap,USA,LargeCap,NASDAQ,XLK,NASDAQ100
+ADS.DE,Adidas,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+ADYEN.AS,Adyen,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+AD.AS,Ahold Delhaize,Consumer Staples,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+AI.PA,Air Liquide,Materials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+AIR.PA,Airbus,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+ALV.DE,Allianz,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+ABI.BR,Anheuser-Busch InBev,Consumer Staples,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+ARGX.BR,Argenx,Health Care,,Healthcare,LargeCap,Europe,LargeCap,EUROSTOXX,XLV,EUROSTOXX
+ASML.AS,ASML Holding,Information Technology,,Technology,LargeCap,Europe,LargeCap,EUROSTOXX,XLK,EUROSTOXX
+CS.PA,Axa,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+BAS.DE,BASF,Materials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+BAYN.DE,Bayer,Health Care,,Healthcare,LargeCap,Europe,LargeCap,EUROSTOXX,XLV,EUROSTOXX
+BBVA.MC,BBVA,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+SAN.MC,Banco Santander,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+BMW.DE,BMW,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+BNP.PA,BNP Paribas,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+BN.PA,Danone,Consumer Staples,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+DB1.DE,Deutsche Bank,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+DB1.DE,Deutsche Börse,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+DHL.DE,Deutsche Post,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+DTE.DE,Deutsche Telekom,Communication,,Communication,LargeCap,Europe,LargeCap,EUROSTOXX,XLC,EUROSTOXX
+ENEL.MI,Enel,Utilities,,Energy,LargeCap,Europe,LargeCap,EUROSTOXX,XLE,EUROSTOXX
+ENI.MI,Eni,Energy,,Energy,LargeCap,Europe,LargeCap,EUROSTOXX,XLE,EUROSTOXX
+EL.PA,EssilorLuxottica,Health Care,,Healthcare,LargeCap,Europe,LargeCap,EUROSTOXX,XLV,EUROSTOXX
+RACE.MI,Ferrari,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+RMS.PA,Hermès,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+IBE.MC,Iberdrola,Utilities,,Energy,LargeCap,Europe,LargeCap,EUROSTOXX,XLE,EUROSTOXX
+ITX.MC,Inditex,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+IFX.DE,Infineon Technologies,Information Technology,,Technology,LargeCap,Europe,LargeCap,EUROSTOXX,XLK,EUROSTOXX
+INGA.AS,ING Group,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+ISP.MI,Intesa Sanpaolo,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+OR.PA,L'Oréal,Consumer Staples,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+MC.PA,LVMH Moët Hennessy Louis Vuitton,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+MBG.DE,Mercedes-Benz Group,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+MUV2.DE,Munich Re,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+NDA-FI.HE,Nordea,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+PRX.AS,Prosus,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+RHM.DE,Rheinmetall,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+SAF.PA,Safran,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+SGO.PA,Saint-Gobain,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+SAN.PA,Sanofi,Health Care,,Healthcare,LargeCap,Europe,LargeCap,EUROSTOXX,XLV,EUROSTOXX
+SAP.DE,SAP,Information Technology,,Technology,LargeCap,Europe,LargeCap,EUROSTOXX,XLK,EUROSTOXX
+SU.PA,Schneider Electric,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+SIE.DE,Siemens,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+ENR.DE,Siemens Energy,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+TTE.PA,TotalEnergies,Energy,,Energy,LargeCap,Europe,LargeCap,EUROSTOXX,XLE,EUROSTOXX
+DG.PA,Vinci SA,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX
+UCG.MI,UniCredit,Financials,,Financials,LargeCap,Europe,LargeCap,EUROSTOXX,XLF,EUROSTOXX
+VOW.DE,Volkswagen Group,Consumer Discretionary,,Consumer,LargeCap,Europe,LargeCap,EUROSTOXX,XLP,EUROSTOXX
+WKL.AS,Wolters Kluwer,Industrials,,Industrials,LargeCap,Europe,LargeCap,EUROSTOXX,XLI,EUROSTOXX

@@ -1,0 +1,36 @@
+company,source_ticker,yfinance_ticker,country,sector,isin,entry_date
+Acciona,ANA,ANA.MC,Spain,Construcción,ES0125220311,2015
+Acciona Energía,ANE,ANE.MC,Spain,Energías renovables,ES0105563003,2022
+Acerinox,ACX,ACX.MC,Spain,"Mineral, metales y transformación",ES0132105018,2015
+ACS,ACS,ACS.MC,Spain,Construcción,ES0167050915,1998
+Aena,AENA,AENA.MC,Spain,Transporte y distribución,ES0105046009,2015
+Amadeus IT Group,AMS,AMS.MC,Spain,Electrónica y software,ES0109067019,2011
+ArcelorMittal,MTS,MTS.MC,Luxembourg,"Mineral, metales y transformación",LU1598757687,2009
+Banco Sabadell,SAB,SAB.MC,Spain,Bancos y cajas de ahorro,ES0113860A34,2004
+bankinter.,BKT,BKT.MC,Spain,Bancos y cajas de ahorro,ES0113679I37,1992
+BBVA,BBVA,BBVA.MC,Spain,Bancos y cajas de ahorro,ES0113211835,1992
+CaixaBank,CABK,CABK.MC,Spain,Bancos y cajas de ahorro,ES0140609019,2009
+Cellnex Telecom,CLNX,CLNX.MC,Spain,Telecomunicaciones y otros,ES0105066007,2016
+Enagás,ENG,ENG.MC,Spain,Electricidad y gas,ES0130960018,2003
+Endesa,ELE,ELE.MC,Spain,Electricidad y gas,ES0130670112,1992
+Ferrovial,FER,FER.MC,Spain,Construcción,ES0118900010,1999
+Fluidra,FDR,FDR.MC,Spain,Ingeniería y otros,ES0137650018,2021
+Grifols,GRF,GRF.MC,Spain,Productos farmacéuticos y biotecnología,ES0171996087,2008
+International Airlines Group,IAG,IAG.MC,Spain,Transporte y distribución,ES0177542018,2011
+Iberdrola,IBE,IBE.MC,Spain,Electricidad y gas,ES0144580Y14,1992
+Inditex,ITX,ITX.MC,Spain,"Textil, vestido y calzado",ES0148396007,2001
+Indra,IDR,IDR.MC,Spain,Electrónica y software,ES0118594417,1999
+Inmobiliaria Colonial,COL,COL.MC,Spain,SOCIMI,ES0139140174,2007
+Logista,LOG,LOG.MC,Spain,Transporte y Distribución,ES0105027009,2022
+MAPFRE,MAP,MAP.MC,Spain,Seguros,ES0124244E34,1992
+Meliá Hotels International,MEL,MEL.MC,Spain,"Ocio, turismo y hostelería",ES0176252718,2016
+Merlin Properties,MRL,MRL.MC,Spain,SOCIMI,ES0105025003,2015
+Naturgy,NTGY,NTGY.MC,Spain,Electricidad y gas,ES0116870314,2018
+Redeia,RED,RED.MC,Spain,Electricidad y gas,ES0173093024,2000
+Repsol,REP,REP.MC,Spain,Petróleo,ES0173516115,1992
+Laboratorios Rovi,ROVI,ROVI.MC,Spain,Productos farmacéuticos y biotecnología,ES0157261019,2021
+Sacyr,SCYR,SCYR.MC,Spain,Construcción,ES0182870214,2022
+Santander,SAN,SAN.MC,Spain,Bancos y cajas de ahorro,ES0113900J37,1992
+Solaria,SLR,SLR.MC,Spain,Energías renovables,ES0165386014,2020
+Telefónica,TEF,TEF.MC,Spain,Telecomunicaciones y otros,ES0178430E18,1992
+Unicaja,UNI,UNI.MC,Spain,Bancos y cajas de ahorro,ES0180907000,2022

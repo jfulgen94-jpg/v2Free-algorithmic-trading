@@ -1,0 +1,41 @@
+name,ticker,region,type
+S&P 500,^GSPC,USA,Equity
+Nasdaq 100,^NDX,USA,Equity
+Russell 2000,^RUT,USA,Equity
+EuroStoxx 50,^STOXX50E,Europe,Equity
+DAX,^GDAXI,Germany,Equity
+CAC 40,^FCHI,France,Equity
+FTSE 100,^FTSE,UK,Equity
+IBEX 35,^IBEX,Spain,Equity
+Nikkei 225,^N225,Japan,Equity
+CSI 300,000300.SS,China,Equity
+Hang Seng,^HSI,Hong Kong,Equity
+ASX 200,^AXJO,Australia,Equity
+KOSPI 200,^KS200,South Korea,Equity
+MSCI Emerging Markets,^MSCIEF,Emerging,Equity
+MSCI World,^MSWI,Global,Equity
+MSCI ACWI,^ACWI,Global,Equity
+Vanguard FTSE EM,VWO,Emerging,ETF
+iShares MSCI EM,EEM,Emerging,ETF
+SPDR Gold Shares,GLD,Global,Commodity
+iShares Gold Trust,IAU,Global,Commodity
+VanEck Gold Miners,GDX,Global,Commodity
+S&P GSCI Gold Index,^SPGSGC,Global,Commodity
+Real Estate Select Sector,XLRE,USA,Sector
+iShares Global REIT,REET,Global,Sector
+Vanguard Real Estate,VNQ,USA,Sector
+Semiconductor ETF,SOXX,USA,Sector
+VanEck Semiconductor,SMH,USA,Sector
+PHLX Semiconductor Index,^SOX,USA,Sector
+Energy Select Sector,XLE,USA,Sector
+Health Care Select Sector,XLV,USA,Sector
+Technology Select Sector,XLK,USA,Sector
+Consumer Discretionary Select,XLY,USA,Sector
+Consumer Staples Select,XLP,USA,Sector
+Financial Select Sector,XLF,USA,Sector
+Utilities Select Sector,XLU,USA,Sector
+Materials Select Sector,XLB,USA,Sector
+Industrial Select Sector,XLI,USA,Sector
+SPDR S&P Biotech,XBI,USA,Sector
+iShares U.S. Home Construction,ITB,USA,Sector
+Invesco Water Resources,PHO,USA,Sector

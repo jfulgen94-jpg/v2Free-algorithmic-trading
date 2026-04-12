@@ -1,0 +1,226 @@
+code,company,yfinance_ticker,source
+4151,"KYOWA KIRIN CO., LTD.",4151.T,indexes.nikkei.co.jp
+4502,"TAKEDA PHARMACEUTICAL CO., LTD.",4502.T,indexes.nikkei.co.jp
+4503,ASTELLAS PHARMA INC.,4503.T,indexes.nikkei.co.jp
+4506,"SUMITOMO PHARMA CO., LTD.",4506.T,indexes.nikkei.co.jp
+4507,"SHIONOGI & CO., LTD.",4507.T,indexes.nikkei.co.jp
+4519,"CHUGAI PHARMACEUTICAL CO., LTD.",4519.T,indexes.nikkei.co.jp
+4523,"EISAI CO., LTD.",4523.T,indexes.nikkei.co.jp
+4568,"DAIICHI SANKYO CO., LTD.",4568.T,indexes.nikkei.co.jp
+4578,"OTSUKA HOLDINGS CO., LTD.",4578.T,indexes.nikkei.co.jp
+4062,"IBIDEN CO., LTD.",4062.T,indexes.nikkei.co.jp
+6479,MINEBEA MITSUMI INC.,6479.T,indexes.nikkei.co.jp
+6501,"HITACHI, LTD.",6501.T,indexes.nikkei.co.jp
+6503,MITSUBISHI ELECTRIC CORP.,6503.T,indexes.nikkei.co.jp
+6504,"FUJI ELECTRIC CO., LTD.",6504.T,indexes.nikkei.co.jp
+6506,YASKAWA ELECTRIC CORP.,6506.T,indexes.nikkei.co.jp
+6526,SOCIONEXT INC.,6526.T,indexes.nikkei.co.jp
+6645,OMRON CORP.,6645.T,indexes.nikkei.co.jp
+6674,GS YUASA CORP.,6674.T,indexes.nikkei.co.jp
+6701,NEC CORP.,6701.T,indexes.nikkei.co.jp
+6702,FUJITSU LTD.,6702.T,indexes.nikkei.co.jp
+6723,RENESAS ELECTRONICS CORP.,6723.T,indexes.nikkei.co.jp
+6724,SEIKO EPSON CORP.,6724.T,indexes.nikkei.co.jp
+6752,PANASONIC HOLDINGS CORP.,6752.T,indexes.nikkei.co.jp
+6753,SHARP CORP.,6753.T,indexes.nikkei.co.jp
+6758,SONY GROUP CORP.,6758.T,indexes.nikkei.co.jp
+6762,TDK CORP.,6762.T,indexes.nikkei.co.jp
+6770,"ALPS ALPINE CO., LTD.",6770.T,indexes.nikkei.co.jp
+6841,YOKOGAWA ELECTRIC CORP.,6841.T,indexes.nikkei.co.jp
+6857,ADVANTEST CORP.,6857.T,indexes.nikkei.co.jp
+6861,KEYENCE CORP.,6861.T,indexes.nikkei.co.jp
+6902,DENSO CORP.,6902.T,indexes.nikkei.co.jp
+6920,LASERTEC CORP.,6920.T,indexes.nikkei.co.jp
+6952,"CASIO COMPUTER CO., LTD.",6952.T,indexes.nikkei.co.jp
+6954,FANUC CORP.,6954.T,indexes.nikkei.co.jp
+6963,"ROHM CO., LTD.",6963.T,indexes.nikkei.co.jp
+6971,KYOCERA CORP.,6971.T,indexes.nikkei.co.jp
+6976,"TAIYO YUDEN CO., LTD.",6976.T,indexes.nikkei.co.jp
+6981,"MURATA MANUFACTURING CO., LTD.",6981.T,indexes.nikkei.co.jp
+7735,"SCREEN HOLDINGS CO., LTD.",7735.T,indexes.nikkei.co.jp
+7751,CANON INC.,7751.T,indexes.nikkei.co.jp
+7752,"RICOH CO., LTD.",7752.T,indexes.nikkei.co.jp
+8035,TOKYO ELECTRON LTD.,8035.T,indexes.nikkei.co.jp
+7201,"NISSAN MOTOR CO., LTD.",7201.T,indexes.nikkei.co.jp
+7202,ISUZU MOTORS LTD.,7202.T,indexes.nikkei.co.jp
+7203,TOYOTA MOTOR CORP.,7203.T,indexes.nikkei.co.jp
+7205,"Hino Motors, Ltd.",7205.T,indexes.nikkei.co.jp
+7211,MITSUBISHI MOTORS CORP.,7211.T,indexes.nikkei.co.jp
+7261,MAZDA MOTOR CORP.,7261.T,indexes.nikkei.co.jp
+7267,"HONDA MOTOR CO., LTD.",7267.T,indexes.nikkei.co.jp
+7269,SUZUKI MOTOR CORP.,7269.T,indexes.nikkei.co.jp
+7270,SUBARU CORP.,7270.T,indexes.nikkei.co.jp
+7272,"YAMAHA MOTOR CO., LTD.",7272.T,indexes.nikkei.co.jp
+4543,TERUMO CORP.,4543.T,indexes.nikkei.co.jp
+4902,"KONICA MINOLTA, INC.",4902.T,indexes.nikkei.co.jp
+6146,DISCO CORP.,6146.T,indexes.nikkei.co.jp
+7731,NIKON CORP.,7731.T,indexes.nikkei.co.jp
+7733,OLYMPUS CORP.,7733.T,indexes.nikkei.co.jp
+7741,HOYA CORP.,7741.T,indexes.nikkei.co.jp
+9432,"NTT, INC.",9432.T,indexes.nikkei.co.jp
+9433,KDDI CORP.,9433.T,indexes.nikkei.co.jp
+9434,SOFTBANK CORP.,9434.T,indexes.nikkei.co.jp
+9984,SOFTBANK GROUP CORP.,9984.T,indexes.nikkei.co.jp
+5831,"SHIZUOKA FINANCIAL GROUP, INC.",5831.T,indexes.nikkei.co.jp
+7186,"YOKOHAMA FINANCIAL GROUP, INC.",7186.T,indexes.nikkei.co.jp
+8304,"AOZORA BANK, LTD.",8304.T,indexes.nikkei.co.jp
+8306,"MITSUBISHI UFJ FINANCIAL GROUP, INC.",8306.T,indexes.nikkei.co.jp
+8308,"RESONA HOLDINGS, INC.",8308.T,indexes.nikkei.co.jp
+8309,"SUMITOMO MITSUI TRUST GROUP, INC.",8309.T,indexes.nikkei.co.jp
+8316,"SUMITOMO MITSUI FINANCIAL GROUP, INC.",8316.T,indexes.nikkei.co.jp
+8331,"THE CHIBA BANK, LTD.",8331.T,indexes.nikkei.co.jp
+8354,"FUKUOKA FINANCIAL GROUP, INC.",8354.T,indexes.nikkei.co.jp
+8411,"MIZUHO FINANCIAL GROUP, INC.",8411.T,indexes.nikkei.co.jp
+8253,"CREDIT SAISON CO., LTD.",8253.T,indexes.nikkei.co.jp
+8591,ORIX CORP.,8591.T,indexes.nikkei.co.jp
+8697,"JAPAN EXCHANGE GROUP, INC.",8697.T,indexes.nikkei.co.jp
+8601,DAIWA SECURITIES GROUP INC.,8601.T,indexes.nikkei.co.jp
+8604,"NOMURA HOLDINGS, INC.",8604.T,indexes.nikkei.co.jp
+8630,"SOMPO HOLDINGS, INC.",8630.T,indexes.nikkei.co.jp
+8725,"MS&AD INSURANCE GROUP HOLDINGS, INC.",8725.T,indexes.nikkei.co.jp
+8750,"DAI-ICHI LIFE HOLDINGS, INC.",8750.T,indexes.nikkei.co.jp
+8766,"TOKIO MARINE HOLDINGS, INC.",8766.T,indexes.nikkei.co.jp
+8795,"T&D HOLDINGS, INC.",8795.T,indexes.nikkei.co.jp
+1332,NISSUI CORP.,1332.T,indexes.nikkei.co.jp
+2002,NISSHIN SEIFUN GROUP INC.,2002.T,indexes.nikkei.co.jp
+2269,"MEIJI HOLDINGS CO., LTD.",2269.T,indexes.nikkei.co.jp
+2282,NH FOODS LTD.,2282.T,indexes.nikkei.co.jp
+2501,SAPPORO HOLDINGS LTD.,2501.T,indexes.nikkei.co.jp
+2502,"ASAHI GROUP HOLDINGS, LTD.",2502.T,indexes.nikkei.co.jp
+2503,"KIRIN HOLDINGS CO., LTD.",2503.T,indexes.nikkei.co.jp
+2801,KIKKOMAN CORP.,2801.T,indexes.nikkei.co.jp
+2802,"AJINOMOTO CO., INC.",2802.T,indexes.nikkei.co.jp
+2871,NICHIREI CORP.,2871.T,indexes.nikkei.co.jp
+2914,JAPAN TOBACCO INC.,2914.T,indexes.nikkei.co.jp
+3086,"J.FRONT RETAILING CO., LTD.",3086.T,indexes.nikkei.co.jp
+3092,"ZOZO, INC.",3092.T,indexes.nikkei.co.jp
+3099,ISETAN MITSUKOSHI HOLDINGS LTD.,3099.T,indexes.nikkei.co.jp
+3382,"SEVEN & I HOLDINGS CO., LTD.",3382.T,indexes.nikkei.co.jp
+7453,"RYOHIN KEIKAKU CO., LTD.",7453.T,indexes.nikkei.co.jp
+8233,"TAKASHIMAYA CO., LTD.",8233.T,indexes.nikkei.co.jp
+8252,"MARUI GROUP CO., LTD.",8252.T,indexes.nikkei.co.jp
+8267,"AEON CO., LTD.",8267.T,indexes.nikkei.co.jp
+9843,"NITORI HOLDINGS CO., LTD.",9843.T,indexes.nikkei.co.jp
+9983,"FAST RETAILING CO., LTD.",9983.T,indexes.nikkei.co.jp
+2413,"M3, INC.",2413.T,indexes.nikkei.co.jp
+2432,"DENA CO., LTD.",2432.T,indexes.nikkei.co.jp
+3659,"NEXON CO., LTD.",3659.T,indexes.nikkei.co.jp
+3697,SHIFT INC.,3697.T,indexes.nikkei.co.jp
+4307,"NOMURA RESEARCH INSTITUTE, LTD.",4307.T,indexes.nikkei.co.jp
+4324,DENTSU GROUP INC.,4324.T,indexes.nikkei.co.jp
+4385,"MERCARI, INC.",4385.T,indexes.nikkei.co.jp
+4661,"ORIENTAL LAND CO., LTD.",4661.T,indexes.nikkei.co.jp
+4689,LY CORP.,4689.T,indexes.nikkei.co.jp
+4704,TREND MICRO INC.,4704.T,indexes.nikkei.co.jp
+4751,"CYBERAGENT, INC.",4751.T,indexes.nikkei.co.jp
+4755,"RAKUTEN GROUP, INC.",4755.T,indexes.nikkei.co.jp
+6098,"RECRUIT HOLDINGS CO., LTD.",6098.T,indexes.nikkei.co.jp
+6178,"JAPAN POST HOLDINGS CO., LTD.",6178.T,indexes.nikkei.co.jp
+6532,"BAYCURRENT, INC.",6532.T,indexes.nikkei.co.jp
+7974,"NINTENDO CO., LTD.",7974.T,indexes.nikkei.co.jp
+9602,"TOHO CO., LTD",9602.T,indexes.nikkei.co.jp
+9735,"SECOM CO., LTD.",9735.T,indexes.nikkei.co.jp
+9766,KONAMI GROUP CORP.,9766.T,indexes.nikkei.co.jp
+1605,INPEX CORP.,1605.T,indexes.nikkei.co.jp
+3401,TEIJIN LTD.,3401.T,indexes.nikkei.co.jp
+3402,"TORAY INDUSTRIES, INC.",3402.T,indexes.nikkei.co.jp
+3861,OJI HOLDINGS CORP.,3861.T,indexes.nikkei.co.jp
+3405,"KURARAY CO., LTD.",3405.T,indexes.nikkei.co.jp
+3407,ASAHI KASEI CORP.,3407.T,indexes.nikkei.co.jp
+4004,RESONAC HOLDINGS CORP.,4004.T,indexes.nikkei.co.jp
+4005,"SUMITOMO CHEMICAL CO., LTD.",4005.T,indexes.nikkei.co.jp
+4021,NISSAN CHEMICAL CORP.,4021.T,indexes.nikkei.co.jp
+4042,TOSOH CORP.,4042.T,indexes.nikkei.co.jp
+4043,TOKUYAMA CORP.,4043.T,indexes.nikkei.co.jp
+4061,"DENKA CO., LTD.",4061.T,indexes.nikkei.co.jp
+4063,"SHIN-ETSU CHEMICAL CO., LTD.",4063.T,indexes.nikkei.co.jp
+4183,"MITSUI CHEMICALS, INC.",4183.T,indexes.nikkei.co.jp
+4188,MITSUBISHI CHEMICAL GROUP CORP.,4188.T,indexes.nikkei.co.jp
+4208,UBE CORP.,4208.T,indexes.nikkei.co.jp
+4452,KAO CORP.,4452.T,indexes.nikkei.co.jp
+4901,FUJIFILM HOLDINGS CORP.,4901.T,indexes.nikkei.co.jp
+4911,"SHISEIDO CO., LTD.",4911.T,indexes.nikkei.co.jp
+6988,NITTO DENKO CORP.,6988.T,indexes.nikkei.co.jp
+5019,"IDEMITSU KOSAN CO., LTD.",5019.T,indexes.nikkei.co.jp
+5020,"ENEOS HOLDINGS, INC.",5020.T,indexes.nikkei.co.jp
+5101,"THE YOKOHAMA RUBBER CO., LTD.",5101.T,indexes.nikkei.co.jp
+5108,BRIDGESTONE CORP.,5108.T,indexes.nikkei.co.jp
+5201,AGC INC.,5201.T,indexes.nikkei.co.jp
+5214,"NIPPON ELECTRIC GLASS CO., LTD.",5214.T,indexes.nikkei.co.jp
+5233,TAIHEIYO CEMENT CORP.,5233.T,indexes.nikkei.co.jp
+5301,"TOKAI CARBON CO., LTD.",5301.T,indexes.nikkei.co.jp
+5332,TOTO LTD.,5332.T,indexes.nikkei.co.jp
+5333,"NGK INSULATORS, LTD.",5333.T,indexes.nikkei.co.jp
+5401,NIPPON STEEL CORP.,5401.T,indexes.nikkei.co.jp
+5406,"KOBE STEEL, LTD.",5406.T,indexes.nikkei.co.jp
+5411,"JFE HOLDINGS, INC.",5411.T,indexes.nikkei.co.jp
+3436,SUMCO CORP.,3436.T,indexes.nikkei.co.jp
+5706,"MITSUI KINZOKU CO., LTD.",5706.T,indexes.nikkei.co.jp
+5711,MITSUBISHI MATERIALS CORP.,5711.T,indexes.nikkei.co.jp
+5713,"SUMITOMO METAL MINING CO., LTD.",5713.T,indexes.nikkei.co.jp
+5714,"DOWA HOLDINGS CO., LTD.",5714.T,indexes.nikkei.co.jp
+5801,"FURUKAWA ELECTRIC CO., LTD.",5801.T,indexes.nikkei.co.jp
+5802,"SUMITOMO ELECTRIC IND., LTD.",5802.T,indexes.nikkei.co.jp
+5803,FUJIKURA LTD.,5803.T,indexes.nikkei.co.jp
+2768,SOJITZ CORP.,2768.T,indexes.nikkei.co.jp
+8001,ITOCHU CORP.,8001.T,indexes.nikkei.co.jp
+8002,MARUBENI CORP.,8002.T,indexes.nikkei.co.jp
+8015,TOYOTA TSUSHO CORP.,8015.T,indexes.nikkei.co.jp
+8031,"MITSUI & CO., LTD.",8031.T,indexes.nikkei.co.jp
+8053,SUMITOMO CORP.,8053.T,indexes.nikkei.co.jp
+8058,MITSUBISHI CORP.,8058.T,indexes.nikkei.co.jp
+1721,COMSYS HOLDINGS CORP.,1721.T,indexes.nikkei.co.jp
+1801,TAISEI CORP.,1801.T,indexes.nikkei.co.jp
+1802,OBAYASHI CORP.,1802.T,indexes.nikkei.co.jp
+1803,SHIMIZU CORP.,1803.T,indexes.nikkei.co.jp
+1808,HASEKO CORP.,1808.T,indexes.nikkei.co.jp
+1812,KAJIMA CORP.,1812.T,indexes.nikkei.co.jp
+1925,"DAIWA HOUSE IND. CO., LTD.",1925.T,indexes.nikkei.co.jp
+1928,"SEKISUI HOUSE, LTD.",1928.T,indexes.nikkei.co.jp
+1963,JGC HOLDINGS CORP.,1963.T,indexes.nikkei.co.jp
+5631,"THE JAPAN STEEL WORKS, LTD.",5631.T,indexes.nikkei.co.jp
+6103,OKUMA CORP.,6103.T,indexes.nikkei.co.jp
+6113,"AMADA CO., LTD.",6113.T,indexes.nikkei.co.jp
+6273,SMC CORP.,6273.T,indexes.nikkei.co.jp
+6301,KOMATSU LTD.,6301.T,indexes.nikkei.co.jp
+6302,"SUMITOMO HEAVY IND., LTD.",6302.T,indexes.nikkei.co.jp
+6305,"HITACHI CONST. MACH. CO., LTD.",6305.T,indexes.nikkei.co.jp
+6326,KUBOTA CORP.,6326.T,indexes.nikkei.co.jp
+6361,EBARA CORP.,6361.T,indexes.nikkei.co.jp
+6367,"DAIKIN INDUSTRIES, LTD.",6367.T,indexes.nikkei.co.jp
+6471,NSK LTD.,6471.T,indexes.nikkei.co.jp
+6472,NTN CORP.,6472.T,indexes.nikkei.co.jp
+6473,JTEKT CORP.,6473.T,indexes.nikkei.co.jp
+7004,KANADEVIA CORP.,7004.T,indexes.nikkei.co.jp
+7011,"MITSUBISHI HEAVY IND., LTD.",7011.T,indexes.nikkei.co.jp
+7013,IHI CORP.,7013.T,indexes.nikkei.co.jp
+7012,"KAWASAKI HEAVY IND., LTD.",7012.T,indexes.nikkei.co.jp
+7832,BANDAI NAMCO HOLDINGS INC.,7832.T,indexes.nikkei.co.jp
+7911,TOPPAN HOLDINGS INC.,7911.T,indexes.nikkei.co.jp
+7912,"DAI NIPPON PRINTING CO., LTD.",7912.T,indexes.nikkei.co.jp
+7951,YAMAHA CORP.,7951.T,indexes.nikkei.co.jp
+3289,TOKYU FUDOSAN HOLDINGS CORP.,3289.T,indexes.nikkei.co.jp
+8801,"MITSUI FUDOSAN CO., LTD.",8801.T,indexes.nikkei.co.jp
+8802,"MITSUBISHI ESTATE CO., LTD.",8802.T,indexes.nikkei.co.jp
+8804,"TOKYO TATEMONO CO., LTD.",8804.T,indexes.nikkei.co.jp
+8830,"SUMITOMO REALTY & DEVELOPMENT CO., LTD.",8830.T,indexes.nikkei.co.jp
+9001,"TOBU RAILWAY CO., LTD.",9001.T,indexes.nikkei.co.jp
+9005,TOKYU CORP.,9005.T,indexes.nikkei.co.jp
+9007,"ODAKYU ELECTRIC RAILWAY CO., LTD.",9007.T,indexes.nikkei.co.jp
+9008,KEIO CORP.,9008.T,indexes.nikkei.co.jp
+9009,"KEISEI ELECTRIC RAILWAY CO., LTD.",9009.T,indexes.nikkei.co.jp
+9020,EAST JAPAN RAILWAY CO.,9020.T,indexes.nikkei.co.jp
+9021,WEST JAPAN RAILWAY CO.,9021.T,indexes.nikkei.co.jp
+9022,"CENTRAL JAPAN RAILWAY CO., LTD.",9022.T,indexes.nikkei.co.jp
+9064,"YAMATO HOLDINGS CO., LTD.",9064.T,indexes.nikkei.co.jp
+9147,"NIPPON EXPRESS HOLDINGS, INC.",9147.T,indexes.nikkei.co.jp
+9101,NIPPON YUSEN K.K.,9101.T,indexes.nikkei.co.jp
+9104,"MITSUI O.S.K.LINES, LTD.",9104.T,indexes.nikkei.co.jp
+9107,"KAWASAKI KISEN KAISHA, LTD.",9107.T,indexes.nikkei.co.jp
+9201,"JAPAN AIRLINES CO., LTD.",9201.T,indexes.nikkei.co.jp
+9202,ANA HOLDINGS INC.,9202.T,indexes.nikkei.co.jp
+9501,"TOKYO ELECTRIC POWER COMPANY HOLDINGS, I",9501.T,indexes.nikkei.co.jp
+9502,"CHUBU ELECTRIC POWER CO., INC.",9502.T,indexes.nikkei.co.jp
+9503,"THE KANSAI ELECTRIC POWER CO., INC.",9503.T,indexes.nikkei.co.jp
+9531,"TOKYO GAS CO., LTD.",9531.T,indexes.nikkei.co.jp
+9532,"OSAKA GAS CO., LTD.",9532.T,indexes.nikkei.co.jp
