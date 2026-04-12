@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Portfolio/briefcase icon -->
+    <path
+        android:pathData="M20,7H4C2.9,7 2,7.9 2,9v9c0,1.1 0.9,2 2,2h16c1.1,0 2,-0.9 2,-2V9C22,7.9 21.1,7 20,7z"
+        android:strokeColor="@color/text_secondary"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M16,7V5c0,-1.1 -0.9,-2 -2,-2h-4C8.9,3 8,3.9 8,5v2"
+        android:strokeColor="@color/text_secondary"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M2,13h20"
+        android:strokeColor="@color/text_secondary"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+</vector>
